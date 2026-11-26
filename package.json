@@ -1,0 +1,1 @@
+{"dependencies":{"react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@types/react":"^19.3.0","@types/react-dom":"^19.3.0","@vitejs/plugin-react":"^5.0.0","vite":"^6.3.5"},"name":"ev-marketplace-react","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"0.0.0"}
